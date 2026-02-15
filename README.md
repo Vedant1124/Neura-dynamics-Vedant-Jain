@@ -176,6 +176,6 @@ Add query clarification for ambiguous questions
 Cache embedding model globally for performance optimization
 
 
-🔟 One Improvement I Would Make Next
+9️⃣ One Improvement I Would Make Next
 
 I would implement a reranking layer to improve retrieval precision and reduce ambiguity in partially answerable queries.
