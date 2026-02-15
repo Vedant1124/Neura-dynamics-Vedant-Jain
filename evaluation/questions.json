@@ -1,0 +1,22 @@
+[
+  {
+    "question": "How long do I have to request a refund?",
+    "type": "answerable"
+  },
+  {
+    "question": "Can I cancel after shipment?",
+    "type": "partially_answerable"
+  },
+  {
+    "question": "Who pays customs duties?",
+    "type": "answerable"
+  },
+  {
+    "question": "Do you offer same-day delivery?",
+    "type": "unanswerable"
+  },
+  {
+    "question": "Is there insurance for international shipping?",
+    "type": "unanswerable"
+  }
+]

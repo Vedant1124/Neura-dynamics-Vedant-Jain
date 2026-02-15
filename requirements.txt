@@ -1,0 +1,24 @@
+# Core LLM + Groq
+groq
+openai
+
+# LangChain core
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+
+# Vector DB
+chromadb
+
+# Embeddings (OpenAI-compatible embeddings OR local fallback)
+sentence-transformers
+
+# Token counting
+tiktoken
+
+# Environment variable management
+python-dotenv
+
+# Utility
+numpy
